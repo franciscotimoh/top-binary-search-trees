@@ -14,4 +14,32 @@ describe("BST", () => {
     test("includes 2 returns false", () => {
         expect(tree.includes(2)).toEqual(false);
     });
+
+    test("height of 8 returns 3", () => {
+        expect(tree.height(8)).toEqual(3);
+    });
+
+    test("height of 6345 returns 0", () => {
+        expect(tree.height(6345)).toEqual(0);
+    });
+
+    test("height of 69 returns undefined", () => {
+        expect(tree.height(69)).toEqual(undefined);
+    });
+
+    test("depth of 4 returns 1", () => {
+        expect(tree.depth(4)).toEqual(1);
+    });
+
+    test("depth of 6345 returns 3", () => {
+        expect(tree.depth(6345)).toEqual(3);
+    });
+
+    test("depth of 69 returns undefined", () => {
+        expect(tree.depth(69)).toEqual(undefined);
+    });
+
+    test("is balanced is true", () => {
+        expect(tree.isBalanced()).toEqual(true);
+    });
 });
